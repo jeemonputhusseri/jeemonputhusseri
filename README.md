@@ -12,4 +12,13 @@ I design and develop full-stack websites, and I build games and apps. I use AI t
 
 ### 🛠️ What I work with
 
-Unity · C# · TypeScript · JavaScript · Blender · AI-assisted development
+| | |
+|---|---|
+| **Languages** | TypeScript · JavaScript · C# · Python · SQL · HTML · CSS |
+| **Websites** | React · Redux · Tailwind CSS · Material UI · Bootstrap · Vite |
+| **Servers** | Node.js · Express · Python · FastAPI |
+| **Data** | MongoDB · SQLite · Supabase · PostgreSQL |
+| **Mobile apps** | React Native · Expo · Capacitor |
+| **Games and 3D** | Unity · Blender |
+| **AI** | Claude Code · Claude API · AI-assisted development |
+| **Tools** | Git · GitHub · Docker · Jest · Vitest |
