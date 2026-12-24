@@ -1,6 +1,6 @@
 # Hi, I'm Jeemon Puthusseri 👋
 
-I design and develop full-stack websites, and I build games and apps. I use AI to assist me.
+I design and develop full-stack websites, and I build games and apps. I use AI, mainly Claude, to assist me.
 
 ### 🐶 Now making
 
